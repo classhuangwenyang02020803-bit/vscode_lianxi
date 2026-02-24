@@ -1,1 +1,1 @@
-55555555
+document.getElementById("myDiv").innerText = "你好";
